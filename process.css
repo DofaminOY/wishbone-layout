@@ -1,0 +1,51 @@
+.process{
+  padding:120px 0;
+  text-align:center;
+}
+
+.process-label{
+  font-size:14px;
+  line-height:20px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#645C55;
+  text-align:center;
+  margin-bottom:13px;
+}
+
+.process-title{
+  font-size:39px;
+  line-height:42px;
+  font-weight:400;
+  color:#1B1A1A;
+  margin-bottom:47px;
+}
+
+.process-items{
+  display:flex;
+  justify-content:center;
+  gap:96px;
+}
+
+.process-item{
+  max-width:300px;
+}
+
+.process-item img{
+  width:117px;
+  height:102px;
+  margin-bottom:30px;
+}
+
+.process-item h3{
+  font-size:17px;
+  font-weight:400;
+  color:#403E3B;
+  margin:15px 0 10px;
+}
+
+.process-item p{
+  font-size:16px;
+  line-height:24px;
+  color:#645C55;
+}

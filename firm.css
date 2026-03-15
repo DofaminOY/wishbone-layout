@@ -1,0 +1,63 @@
+
+.firm-section {
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.firm-card {
+  width: 768px;
+  height: 582px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.firm-title {
+  width: 40%;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 38px;
+  color: rgba(64, 62, 59, 1);
+}
+
+.firm-content {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.firm-content p {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: rgba(64, 62, 59, 1);
+}
+
+.firm-person {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.firm-person img{
+  width:84px;
+  height:84px;
+  border-radius:50%;
+  border:3px solid #CEC4BC;
+  object-fit:cover;
+}
+
+.firm-person-info h4 {
+  font-weight: 400;
+  font-size: 1.05rem;
+  line-height: 1.4rem;
+  color: rgba(27, 26, 26, 1);
+}
+
+.firm-person-info span {
+  font-size: 0.9rem;
+  color: rgba(100, 92, 85, 1);
+}

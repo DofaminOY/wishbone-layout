@@ -1,0 +1,35 @@
+.project-staircase{
+  position:relative;
+  max-width:1440px;
+  width:100%;
+}
+
+.project-staircase img{
+  width:100%;
+  height:600px;
+  object-fit:cover;
+  display:block;
+}
+
+.project-staircase-info{
+  position:absolute;
+  right:75px;
+  top:50%;
+  transform:translateY(-50%);
+  width:285px;
+}
+
+.project-staircase-label{
+  font-size:14px;
+  line-height:20px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#403E3B;
+  margin-bottom:6px;
+}
+
+.project-staircase-text{
+  font-size:16px;
+  line-height:24px;
+  color:#645C55;
+}

@@ -1,0 +1,77 @@
+.team {
+  max-width: 1440px;
+  width: 100%;
+  padding: 100px 136px;
+  background: #ffffff;
+}
+
+.team-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.team-left {
+  width: 378px;
+  flex-shrink: 0;
+}
+
+.team-title {
+  font-size: 39px;
+  line-height: 42px;
+  font-weight: 400;
+  color: #1b1a1a;
+  margin-bottom: 14px;
+}
+
+.team-text {
+  font-size: 16px;
+  line-height: 24px;
+  color: #645c55;
+  margin-bottom: 41px;
+}
+
+.team-link {
+  font-size: 16px;
+  line-height: 24px;
+  color: #1b1a1a;
+  text-decoration: none;
+}
+
+.team-list {
+  width: 773px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 144px;
+  row-gap: 36px;
+}
+
+.team-item {
+  width: 280px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.team-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 3px solid #cec4bc;
+  object-fit: cover;
+  display: block;
+}
+
+.team-info h3 {
+  font-size: 17px;
+  line-height: 26px;
+  font-weight: 400;
+  color: #1b1a1a;
+}
+
+.team-info p {
+  font-size: 14px;
+  line-height: 14px;
+  color: #645c55;
+}

@@ -1,0 +1,36 @@
+
+.project {
+  position: relative;
+  max-width: 1440px;
+  width: 100%;
+}
+
+.project-image {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  display: block;
+}
+
+.project-info{
+  position: absolute;
+  right: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 300px;
+}
+.project-label {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  color: #403e3b;
+}
+
+.project-text {
+  width: 285px;
+  font-size: 16px;
+  line-height: 24px;
+  color: #645c55;
+}

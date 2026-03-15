@@ -1,0 +1,43 @@
+.get-in-touch {
+  max-width: 1440px;
+  width: 100%;
+  min-height: 314px;
+  background: #cec4bc;
+  padding: 100px 136px;
+}
+
+.get-in-touch-container {
+  max-width: 1168px;
+  width: 100%;
+  min-height: 114px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.get-in-touch-left {
+  width: 576px;
+}
+
+.get-in-touch-label {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #645c55;
+}
+
+.get-in-touch-title {
+  font-size: 40px;
+  line-height: 42px;
+  font-weight: 400;
+  color: #1b1a1a;
+}
+
+.get-in-touch-link {
+  font-size: 16px;
+  line-height: 24px;
+  color: #1b1a1a;
+  text-decoration: none;
+}
